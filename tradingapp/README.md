@@ -24,7 +24,7 @@ This project fulfills the requirements for the "021 Trading App Flutter Assignme
    ```bash
    flutter pub get && flutter run
    ```
-5. No extra backend or configuration is required!
 
 ## Walkthrough Video
-*(Attach your Loom or screen recording link here before submission)*
+
+https://drive.google.com/file/d/1qfFvF_a0BCfpJPymcn9A6rVz700lEqoF/view?usp=drive_link
